@@ -1,0 +1,14 @@
+node_modules/
+dist/
+output/
+.env
+*.mp4
+*.webm
+*.mkv
+*.srt
+*.vtt
+*.json
+!package.json
+!tsconfig.json
+!package-lock.json
+.DS_Store
